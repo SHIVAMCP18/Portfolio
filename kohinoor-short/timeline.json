@@ -1,0 +1,32 @@
+[
+ {
+  "kind": "scene",
+  "id": "s01",
+  "start": 0,
+  "dur": 6.458
+ },
+ {
+  "kind": "scene",
+  "id": "s02",
+  "start": 6.458,
+  "dur": 11.623
+ },
+ {
+  "kind": "scene",
+  "id": "s03",
+  "start": 18.081,
+  "dur": 13.207
+ },
+ {
+  "kind": "scene",
+  "id": "s04",
+  "start": 31.288,
+  "dur": 7.137
+ },
+ {
+  "kind": "scene",
+  "id": "s05",
+  "start": 38.425,
+  "dur": 12.467
+ }
+]
