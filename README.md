@@ -39,3 +39,28 @@ mkdir -p models && cd models && for f in kokoro-v1.0.onnx voices-v1.0.bin; do cu
 
 ## Thumbnail rule
 Thumbnails, banners and other channel graphics use **English** text (Oswald font), even when the video is in Hindi. Narration and captions stay in Hindi.
+
+## Shorts safe zone (YouTube Shorts + Instagram Reels)
+Shorts are posted on BOTH YouTube and Instagram. On phones the top of the frame
+is hidden by the notch/Dynamic Island and the app's top bar, and the bottom and
+right side are covered by the caption, buttons and profile row.
+For every 1080×1920 Short:
+- Keep all text, labels, titles and key images inside **x 90–930, y 300–1480**.
+- Nothing important in the top 300 px (camera/notch + app header).
+- Nothing important in the bottom 440 px (title, username, music row).
+- Nothing important in the right 150 px (like/comment/share buttons).
+- Burned-in captions sit around y 1250–1450, centered, max ~840 px wide.
+- Backgrounds/scenery can still fill the full frame. Only the content must stay inside the safe box.
+- Thumbnails/covers: keep the English title in the middle third so the
+  Instagram 4:5 / 1:1 grid crop still shows it.
+
+## Delivery checklist (every video + Short)
+After rendering, always give the user, for BOTH the full video and the Short:
+1. Title (English, per the thumbnail rule)
+2. Description (English; chapters + sources for the full video)
+3. Tags. First search online for trending/high-volume tags and keywords for the
+   topic (YouTube + Instagram hashtags), then add many relevant ones (~25–40 for the
+   full video within YouTube's 500-character tag limit, plus ~15–20 Instagram hashtags).
+4. Captions as separately named files:
+   `<Topic>-Full-Video-Hindi-Captions.srt` and `<Topic>-Short-Hindi-Captions.srt`
+5. Thumbnails (English): 1280×720 for the video, 1080×1920 cover for the Short.
