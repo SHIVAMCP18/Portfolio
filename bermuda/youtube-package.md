@@ -43,3 +43,35 @@ Bermuda Triangle, बरमूडा ट्रायंगल, Bermuda Triangle 
 
 ## Pinned comment
 > अगर आपका जहाज़ बरमूडा ट्रायंगल से गुज़रे, तो क्या आप डरेंगे? 😄 और अगली वीडियो किस रहस्य पर हो? कमेंट करें 👇
+
+---
+## English version (use this)
+**Title:** Bermuda Triangle: Real Mystery or the Biggest Myth? | Full Story in Hindi
+
+**Description:**
+```
+Ships vanish without a trace. Planes disappear from radar. Compasses spin out of control. Welcome to the Bermuda Triangle, the "Devil's Triangle" between Miami, Bermuda and Puerto Rico.
+
+But is the mystery real? In this video we open every famous case, from Columbus's strange compass in 1492, to Flight 19's five lost bombers in 1945, the USS Cyclops and its 306 crew, and the boat that vanished 19 minutes before the Coast Guard arrived. Then we look at what science says.
+
+0:00 Intro
+0:50 Columbus's Compass
+1:33 Flight 19
+3:35 The Missing Ships
+5:01 How the Legend Was Born
+6:01 The Librarian Detective
+6:55 What Science Says
+8:35 Real or Myth?
+
+Sources:
+• NOAA Ocean Service, "What is the Bermuda Triangle?"
+• US Navy Board of Investigation, Flight 19 (1946)
+• Lawrence David Kusche, "The Bermuda Triangle Mystery — Solved" (1975)
+• History.com · National Geographic · HistoryExtra
+
+All illustrations, animation and music are original. Narration: Kokoro TTS (Hindi).
+
+#BermudaTriangle #Flight19 #Mystery #History #Documentary #Hindi
+```
+
+**Tags:** Bermuda Triangle, Bermuda Triangle mystery, Bermuda Triangle explained, Bermuda Triangle in Hindi, Devil's Triangle, Flight 19, USS Cyclops, Bermuda Triangle facts, Bermuda Triangle real or myth, ocean mysteries, unsolved mysteries, history documentary, Gulf Stream, rogue waves, Hindi documentary

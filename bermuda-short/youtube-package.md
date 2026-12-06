@@ -15,3 +15,16 @@ Vertical 1080×1920, ~53 s, Hindi captions burned in. Publish the full video fir
 
 ## Tags
 Bermuda Triangle, बरमूडा ट्रायंगल, Bermuda Triangle shorts, Flight 19, mystery shorts Hindi, facts in Hindi
+
+---
+## English version (use this)
+**Title:** Do Ships Really Vanish in the Bermuda Triangle? 😱 #shorts
+
+**Description:**
+```
+Planes lost, ships gone without a trace… mystery or just a good story? The truth will surprise you. 🌊 Watch the full story on the channel!
+
+#bermudatriangle #shorts #mystery #flight19 #facts #history
+```
+
+**Tags:** Bermuda Triangle, Bermuda Triangle shorts, Flight 19, mystery shorts, ocean mysteries, history facts
