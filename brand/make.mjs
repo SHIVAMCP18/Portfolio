@@ -1,0 +1,29 @@
+import * as L from '../lib/inkamber.mjs';
+import * as T from '../lib/toon.mjs';
+import fs from 'node:fs';
+const INK = '#1E1612';
+const ring = (inner, bg = '#0E2236') => `<circle cx="400" cy="400" r="400" fill="${bg}"/>${inner}<circle cx="400" cy="400" r="384" fill="none" stroke="#E8C25A" stroke-width="22"/><circle cx="400" cy="400" r="358" fill="none" stroke="#E8C25A" stroke-width="5" opacity="0.6"/>`;
+const rays = (cx, cy, n = 24, R = 420, c = '#FFE9A8', op = 0.12) => Array.from({ length: n }, (_, i) => { const a = i / n * Math.PI * 2, b = a + Math.PI / n * 0.6; return `<path d="M${cx} ${cy}L${cx + Math.cos(a) * R} ${cy + Math.sin(a) * R}L${cx + Math.cos(b) * R} ${cy + Math.sin(b) * R}z" fill="${c}" opacity="${op}"/>`; }).join('');
+const globe = (cx, cy, r) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#2E6E8E" stroke="${INK}" stroke-width="8"/><path d="M${cx - r * 0.55} ${cy - r * 0.5}q${r * 0.3} -${r * 0.25} ${r * 0.55} 0q${r * 0.2} ${r * 0.35} -${r * 0.1} ${r * 0.55}q-${r * 0.35} ${r * 0.1} -${r * 0.45} -${r * 0.2}z M${cx + r * 0.1} ${cy - r * 0.1}q${r * 0.4} -${r * 0.2} ${r * 0.6} ${r * 0.15}q-${r * 0.05} ${r * 0.5} -${r * 0.35} ${r * 0.6}q-${r * 0.25} -${r * 0.35} -${r * 0.25} -${r * 0.75}z" fill="#E8D8A8" stroke="${INK}" stroke-width="5"/><ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r * 0.35}" fill="none" stroke="#FFF" stroke-width="3" opacity="0.35"/><path d="M${cx} ${cy - r}v${2 * r}" stroke="#FFF" stroke-width="3" opacity="0.35"/>`;
+// A: mascot explorer with magnifier in front of a globe
+const hat = `<path d="M-120 -470q120 -40 240 0q-14 20 -120 22q-106 -2 -120 -22z" fill="#C9A66A" stroke="${INK}" stroke-width="6"/><path d="M-80 -476q-6 -110 80 -116q86 6 80 116z" fill="#D8B878" stroke="${INK}" stroke-width="6"/><path d="M-80 -490q80 -18 160 0" stroke="#7A4A26" stroke-width="14" fill="none"/>`;
+const A = ring(`${rays(400, 400)}${globe(560, 330, 170)}<g transform="translate(330 905) scale(1.15)">${T.guy(0, 0, 1, { outfit: 'khaki', hair: 'none', face: 'shock', pose: 'hold', skin: '#E0A878' }).replace(/<g class="guy" ><g transform="translate\(0 0\) scale\(1 1\)">/, '<g><g>')}<g>${hat}</g></g>
+  <g transform="translate(560 470)"><circle cx="0" cy="0" r="92" fill="#DFF6FF" fill-opacity="0.35" stroke="#2A2A2A" stroke-width="20"/><circle cx="0" cy="0" r="92" fill="none" stroke="#E8C25A" stroke-width="6"/><path d="M-60 66l-90 100" stroke="#5E3818" stroke-width="34" stroke-linecap="round"/><path d="M-36 -40q30 -20 60 0" stroke="#FFF" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.8"/><text x="0" y="40" text-anchor="middle" font-family="'Baloo 2'" font-weight="800" font-size="120" fill="#C2263A">?</text></g>`);
+// B: emblem — compass rose + "इ" + scroll banner
+let ticks = ''; for (let i = 0; i < 32; i++) { const a = i / 32 * Math.PI * 2; ticks += `<line x1="${400 + Math.cos(a) * 300}" y1="${400 + Math.sin(a) * 300}" x2="${400 + Math.cos(a) * (i % 4 ? 318 : 334)}" y2="${400 + Math.sin(a) * (i % 4 ? 318 : 334)}" stroke="#E8C25A" stroke-width="${i % 4 ? 3 : 7}"/>`; }
+const star = (r1, r2, c1, c2, rot = 0) => [0, 1, 2, 3].map((i) => { const a = (i * 90 + rot) * Math.PI / 180; const p = (ang, r) => `${400 + Math.cos(ang) * r} ${400 + Math.sin(ang) * r}`; return `<path d="M400 400L${p(a - 0.25, r2)}L${p(a, r1)}z" fill="${c1}" stroke="${INK}" stroke-width="3"/><path d="M400 400L${p(a + 0.25, r2)}L${p(a, r1)}z" fill="${c2}" stroke="${INK}" stroke-width="3"/>`; }).join('');
+const B = ring(`${rays(400, 400, 32, 420, '#E8C25A', 0.08)}${ticks}${star(250, 70, '#B8862A', '#E8C25A', 45)}${star(300, 80, '#C2263A', '#E85A4A', 0)}<circle cx="400" cy="400" r="128" fill="#0E2236" stroke="#E8C25A" stroke-width="10"/>
+  <text x="400" y="470" text-anchor="middle" font-family="'Baloo 2'" font-weight="800" font-size="200" fill="#FFF6DA" stroke="${INK}" stroke-width="6" paint-order="stroke">इ</text>`, '#14243A');
+// C: glowing open book with history icons rising (pyramid, ship, crown, question)
+const C = ring(`<circle cx="400" cy="400" r="360" fill="url(#cg)"/>${rays(400, 520, 28, 420, '#FFE9A8', 0.16)}
+  <g transform="translate(400 470)"><path d="M-40 -150l90 -150l90 150z" transform="translate(-160 20) scale(0.7)" fill="#E8B85A" stroke="${INK}" stroke-width="7"/>
+  <g transform="translate(150 -170) scale(0.38)">${T.caravel(0, 0, 1)}</g>
+  <path d="M-70 -260l30 50l40 -60l40 60l30 -50l-14 80h-112z" fill="#E8C25A" stroke="${INK}" stroke-width="6"/><circle cx="0" cy="-292" r="14" fill="#C2263A" stroke="${INK}" stroke-width="4"/>
+  <path d="M-250 40q125 -60 250 0q125 -60 250 0v150q-125 -60 -250 0q-125 -60 -250 0z" fill="#F7F1E3" stroke="${INK}" stroke-width="8"/><path d="M0 40v150" stroke="${INK}" stroke-width="6"/>
+  ${[0, 1, 2].map((i) => `<path d="M${-220} ${80 + i * 30}q100 -40 190 0M${30} ${80 + i * 30}q100 -40 190 0" stroke="#8A7258" stroke-width="5" fill="none"/>`).join('')}
+  <path d="M-260 190q130 -50 260 10q130 -60 260 -10v24q-130 -46 -260 10q-130 -56 -260 -10z" fill="#7A3E17" stroke="${INK}" stroke-width="6"/></g>`, '#0E2236');
+const defs = `<defs>${T.toonDefs()}<radialGradient id="cg" cx="0.5" cy="0.62" r="0.6"><stop offset="0" stop-color="#3A5A7A"/><stop offset="1" stop-color="#0E2236"/></radialGradient></defs>`;
+const F = '../kohinoor/build/assets';
+for (const [k, art] of Object.entries({ A, B, C })) {
+  fs.writeFileSync(new URL(`./logo-${k}.html`, import.meta.url), `<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Baloo 2';src:url(${F}/baloo-2-devanagari-800-normal.woff2);font-weight:800}html,body{margin:0;background:transparent}</style></head><body>${L.defs()}<svg viewBox="0 0 800 800" width="800" height="800" style="display:block"><clipPath id="cc"><circle cx="400" cy="400" r="400"/></clipPath>${defs}<g clip-path="url(#cc)">${art}</g></svg></body></html>`);
+}
