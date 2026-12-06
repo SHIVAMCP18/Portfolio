@@ -64,3 +64,10 @@ After rendering, always give the user, for BOTH the full video and the Short:
 4. Captions as separately named files:
    `<Topic>-Full-Video-Hindi-Captions.srt` and `<Topic>-Short-Hindi-Captions.srt`
 5. Thumbnails (English): 1280×720 for the video, 1080×1920 cover for the Short.
+
+## Shorts cut from a finished video
+`node tools/clip_short.mjs <name>-short` reads `<name>-short/short.json`
+(`src`, `srt`, `lang`, `segments` [[start,end],…], `title` "line1|badge", `cta`, `out`, `captions`).
+It frames the 16:9 video in the middle of a 1080×1920 canvas over a blurred copy, adds the hook title,
+burned-in captions and an end card, all inside the safe zone, and writes a matching `.srt`.
+Cover: `node tools/short_cover.mjs <16:9 thumb.png> "TOP TEXT" "BADGE" <out.jpg>`.

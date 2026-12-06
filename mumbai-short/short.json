@@ -1,0 +1,19 @@
+{
+ "src": "mumbai/output/mumbai-1080p.mp4",
+ "srt": "mumbai/captions.srt",
+ "lang": "hi",
+ "segments": [
+  [
+   0,
+   5.8
+  ],
+  [
+   26.0,
+   70.6
+  ]
+ ],
+ "title": "26/11: वो 60 घंटे|मुंबई, 2008",
+ "cta": "पूरी कहानी चैनल पर",
+ "out": "26-11-Mumbai-Short.mp4",
+ "captions": "26-11-Mumbai-Short-Hindi-Captions.srt"
+}
