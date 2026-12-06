@@ -36,3 +36,6 @@ mkdir -p models && cd models && for f in kokoro-v1.0.onnx voices-v1.0.bin; do cu
 5. Write `<video>/scenes.mjs`. Use `A.cue('word')` to time animations to the narration.
 6. `node lib/build.mjs <video>`, then storyboard it with `npx hyperframes snapshot <video>/build --at ...`
 7. `npx hyperframes render <video>/build -o <video>/output/film.mp4 -q looks -w 4`
+
+## Thumbnail rule
+Thumbnails, banners and other channel graphics use **English** text (Oswald font), even when the video is in Hindi. Narration and captions stay in Hindi.

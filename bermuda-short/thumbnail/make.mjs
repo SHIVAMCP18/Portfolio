@@ -9,12 +9,12 @@ const art = vertical
 const svg = `${L.defs()}<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="position:absolute;inset:0"><defs>${T.toonDefs()}</defs>${art}</svg>`;
 const A = '../../kohinoor/build/assets';
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face{font-family:'Baloo 2';src:url(${A}/baloo-2-devanagari-800-normal.woff2);font-weight:800}
+@font-face{font-family:'Oswald';src:url(${A}/oswald-latin-700-normal.woff2);font-weight:700}
 html,body{margin:0}#c{position:relative;width:${W}px;height:${H}px;overflow:hidden;background:#000}
 .o{text-shadow:-6px -6px 0 #0A101C,6px -6px 0 #0A101C,-6px 6px 0 #0A101C,6px 6px 0 #0A101C,0 7px 0 #0A101C,7px 0 0 #0A101C,16px 18px 0 #0A101C}
-.t{position:absolute;${vertical ? 'left:0;right:0;text-align:center;top:150px;font:800 190px/1.0' : 'left:60px;top:60px;font:800 190px/1.0'} 'Baloo 2';color:#FFF6DA}
+.t{position:absolute;${vertical ? 'left:0;right:0;text-align:center;top:150px;font:700 200px/0.95' : 'left:60px;top:50px;font:700 190px/0.95'} 'Oswald';letter-spacing:2px;color:#FFF6DA}
 .t span{color:#F0D27A}
-.b{position:absolute;${vertical ? 'left:50%;top:590px;transform:translateX(-50%) rotate(-3deg)' : 'left:80px;top:560px;transform:rotate(-3deg)'};white-space:nowrap;background:#C2263A;color:#FFF;font:800 ${vertical ? 120 : 110}px 'Baloo 2';padding:0 44px;border:8px solid #0A101C;box-shadow:12px 14px 0 rgba(0,0,0,.5)}
+.b{position:absolute;${vertical ? 'left:50%;top:620px;transform:translateX(-50%) rotate(-3deg)' : 'left:70px;top:510px;transform:rotate(-3deg)'};white-space:nowrap;background:#C2263A;color:#FFF;font:700 ${vertical ? 110 : 104}px 'Oswald';padding:6px 44px;border:8px solid #0A101C;box-shadow:12px 14px 0 rgba(0,0,0,.5)}
 .v{position:absolute;inset:0;background:url(${A}/vignette.png) 0 0/100% 100%}
-</style></head><body><div id="c">${svg}<div class="v"></div><div class="t o">बरमूडा<br><span>ट्रायंगल</span></div><div class="b">सच या मिथ?</div></div></body></html>`;
+</style></head><body><div id="c">${svg}<div class="v"></div><div class="t o">BERMUDA<br><span>TRIANGLE</span></div><div class="b">REAL OR MYTH?</div></div></body></html>`;
 fs.writeFileSync(new URL(vertical ? '../../bermuda-short/thumbnail/thumb.html' : './thumb.html', import.meta.url), html);
