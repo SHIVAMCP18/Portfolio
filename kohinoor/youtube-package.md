@@ -43,3 +43,36 @@ Kohinoor, Kohinoor diamond, कोहिनूर, कोहिनूर ही�
 
 ## Pinned comment
 > आपके हिसाब से कोहिनूर का असली मालिक कौन है: भारत, पाकिस्तान, अफ़ग़ानिस्तान, ईरान… या ब्रिटेन? कमेंट में बताइए 👇
+
+
+---
+## English version (use this)
+**Title:** Koh-i-Noor – The Full Story of the "Cursed" Diamond (Hindi)
+
+**Description:**
+```
+A diamond that fits in the palm of your hand. Yet emperors were killed for it, a city was massacred, and a ten-year-old boy lost his kingdom. Today it sits in the Tower of London, and four countries claim it.
+
+From a river in Golconda to the Mughal Peacock Throne, from Nader Shah's plunder to Ranjit Singh's armband, and from Maharaja Duleep Singh to Queen Victoria's crown: the full story of the Koh-i-Noor. Is it really cursed, or is it a story of greed?
+
+0:00 Intro
+0:59 A Stone from the River
+2:03 The Mughal Treasury
+3:06 Nader Shah
+4:39 From Kabul to Lahore
+6:07 A Child's Diamond
+7:47 The Crown Jewel
+9:29 Who Really Owns It?
+
+Sources:
+• William Dalrymple & Anita Anand, "Koh-i-Noor" (2017)
+• Treaty of Lahore, 29 March 1849, Article III
+• Historic Royal Palaces, Tower of London Jewel House (2024)
+• Buckingham Palace, Coronation 2023 · BBC (2010) · Reuters / The Hindu (Apr 2026)
+
+Note: the exact origin of the Koh-i-Noor is unknown. The "curse" and the turban-swap story are legends, and the video presents them as such. Maps show coastlines only. All illustrations, animation and music are original. Narration: Kokoro TTS (Hindi).
+
+#Kohinoor #KohiNoor #CursedDiamond #History #Documentary #Hindi
+```
+
+**Tags:** Kohinoor, Koh-i-Noor, Kohinoor diamond, Kohinoor history, Kohinoor in Hindi, Kohinoor full story, Kohinoor curse, cursed diamond, Kohinoor return to India, who owns Kohinoor, Peacock Throne, Nader Shah, Maharaja Ranjit Singh, Duleep Singh, Treaty of Lahore, Tower of London, Crown Jewels, Queen Victoria, Golconda diamond, Mughal history, Indian history Hindi, history documentary

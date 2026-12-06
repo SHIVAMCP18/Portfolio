@@ -18,3 +18,17 @@ Alternative: 10 साल के बच्चे से छीना गया �
 
 ## Tags
 Kohinoor, कोहिनूर, Kohinoor shorts, cursed diamond, Kohinoor history, history shorts Hindi, Ranjit Singh, Duleep Singh, Nadir Shah
+
+
+---
+## English version (use this)
+**Title:** Is the Koh-i-Noor Really Cursed? 💎 #shorts
+
+**Description:**
+```
+4 owners, 4 downfalls… a curse or just greed? Watch the full story on the channel!
+
+#kohinoor #shorts #history #cursed #diamond #facts
+```
+
+**Tags:** Kohinoor, Koh-i-Noor, Kohinoor shorts, cursed diamond, Kohinoor history, Kohinoor curse, history shorts, Ranjit Singh, Duleep Singh, Nader Shah, Crown Jewels

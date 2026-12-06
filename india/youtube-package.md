@@ -50,3 +50,38 @@ India History, History of India, Bharat ka itihas, Bharat ki puri history, India
 1. **s01–s02** 25% → 4%: "भारत कभी दुनिया का सबसे अमीर देश था"
 2. **s12** शून्य: "आज पूरी दुनिया भारत की गिनती से गिनती करती है"
 3. **s21** प्लासी: "जीत लड़ाई से कम, धोखे से ज़्यादा"
+
+
+---
+## English version (use this)
+**Title:** The Entire History of India – 5000 Years in 15 Minutes (Hindi)
+
+**Description:**
+```
+Around 1700, India produced nearly a quarter of the world's wealth. By 1947, that had fallen to about four percent. Today India is again one of the world's largest economies. How did such a rich country become poor? And with hundreds of languages, religions and cultures, how did it stay one nation?
+
+From the Indus Valley Civilisation to the Vedic age, the Buddha and Mahavira, the Mauryas and Emperor Ashoka, the Gupta golden age, Nalanda, the Cholas, the Delhi Sultanate, Vijayanagara, the Mughals, Chhatrapati Shivaji Maharaj, the East India Company, 1857, the freedom struggle, Partition, the Constitution, the 1991 reforms, Mangalyaan and UPI: the full history of India.
+
+0:00 Intro
+1:02 Cities of the Indus
+2:41 From the Buddha to Ashoka
+4:09 The Golden Age
+5:24 Sultanates and Empires
+7:28 Company Rule
+9:34 Independence
+11:22 A New India
+13:18 The Answer
+
+Sources:
+• Romila Thapar, "Early India" · Upinder Singh, "A History of Ancient and Early Medieval India"
+• J. M. Kenoyer, "Ancient Cities of the Indus Valley Civilization"
+• Satish Chandra, "Medieval India" · J. F. Richards, "The Mughal Empire"
+• Angus Maddison, "The World Economy: A Millennial Perspective" (OECD)
+• William Dalrymple, "The Anarchy" · Bipan Chandra, "India's Struggle for Independence" · Ramachandra Guha, "India After Gandhi"
+
+Note: maps show coastlines and places only, not political borders. Economic figures (25% / 4%) are historical estimates by Angus Maddison. All illustrations, animation and music are original. Narration: Kokoro TTS (Hindi).
+
+#India #IndianHistory #Bharat #History #Documentary #Hindi
+```
+
+**Tags:** India history, history of India, Indian history, Indian history in Hindi, Bharat ka itihas, India documentary, Indus Valley Civilization, Maurya Empire, Ashoka, Gupta Empire, golden age of India, Nalanda, Chola Empire, Delhi Sultanate, Vijayanagara, Mughal Empire, Shivaji Maharaj, East India Company, 1857 revolt, Indian independence, Partition of India, Constitution of India, 1991 reforms, golden bird India, UPSC history, history documentary

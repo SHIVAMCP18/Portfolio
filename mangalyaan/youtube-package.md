@@ -63,3 +63,36 @@ Get the exact timestamps from `timeline.json` (scenes s01–s03, s08, s22).
 
 ## Schedule
 Hindi audiences are most active in the evening, so post at **7:00 PM IST**. Keep the same day every week.
+
+
+---
+## English version (use this)
+**Title:** How India Reached Mars on the First Try | Mangalyaan Full Story in Hindi
+
+**Description:**
+```
+On the morning of September 24, 2014, ISRO's control room in Bengaluru held its breath. Millions of kilometres away, Mangalyaan's engine had been switched off for almost 300 days. If it failed to fire, the spacecraft would be lost forever. How did a country that had never sent a probe to another planet reach Mars on its very first try, for less than the cost of a Hollywood movie? This is the full story of Mangalyaan.
+
+0:00 Intro
+1:01 The Dream
+3:03 Small Rocket, Big Trick
+5:20 A 300-Day Journey
+6:18 September 24
+8:02 The World Watches
+8:49 From 6 Months to 8 Years
+9:42 The Answer
+
+Sources:
+• ISRO – Mars Orbiter Mission press releases (2013–2014) & mission-end statement (Oct 2022)
+• BBC News, Jonathan Amos, 24 Sep 2014
+• K. Radhakrishnan, "My Odyssey" (2016)
+• PM Narendra Modi, ISTRAC speech, 24 Sep 2014
+• The New York Times, cartoon (Sep 2014) and editor's note (Oct 2014)
+• RBI – ₹2000 note design (2016)
+
+Note: some figures are approximate, such as the engine burn (~23–24 min) and signal delay (~12.5 min). All illustrations, animation and music are original. Narration: Kokoro TTS (Hindi).
+
+#Mangalyaan #ISRO #MarsOrbiterMission #Space #Science #History #Hindi
+```
+
+**Tags:** Mangalyaan, Mangalyaan full story, Mars Orbiter Mission, ISRO, ISRO Mars mission, India Mars mission, Mangalyaan in Hindi, ISRO documentary, India space history, cheapest Mars mission, Mars mission explained, ISRO achievements, Indian space program, PSLV, space documentary Hindi, science in Hindi, Chandrayaan, Mars, India first try Mars

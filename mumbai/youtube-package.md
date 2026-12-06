@@ -55,3 +55,40 @@ Note: Tahawwur Rana is an accused; the trial is ongoing (as of Nov 2026). Times 
 
 ## Monetization note
 Tragedy topics can get "limited ads" if they show violence. This video avoids that: no gore, no weapons on attackers, and a respectful tone. If YouTube still gives a yellow icon, request a human review.
+
+
+---
+## English version (use this)
+**Title:** 26/11 Mumbai Attacks – The Full Story of Those 60 Hours (Hindi)
+
+**Description:**
+```
+November 26, 2008, 8:15 PM. A rubber dinghy landed on the shore at Colaba, and for the next 60 hours a city of 20 million people was held hostage. How could just ten men stop such a huge city? Why did it take security forces 60 hours? And what did India change afterwards?
+
+This is not a story of fear, but of courage. Vishnu Zende, nurse Anjali Kulthe, Hemant Karkare, Ashok Kamte, Vijay Salaskar, Tukaram Omble, the Taj staff, Karambir Singh Kang, Sandra Samuel, Major Sandeep Unnikrishnan and Havildar Gajender Singh Bisht: the people who stood up to fear that night.
+
+0:00 Intro
+1:12 The Sea Route
+2:54 That Night
+5:30 Siege of the Hotels
+7:38 Operation Black Tornado
+9:28 The Search for Truth
+11:01 What Changed
+12:21 Today
+
+Sources:
+• Ram Pradhan High Level Enquiry Committee report (2009)
+• Special Court judgment, State of Maharashtra v. Kasab (2010) · Supreme Court of India (2012)
+• US Department of Justice: David Headley plea (2010) and sentencing (2013)
+• NIA Act, 2008 · Ministry of Home Affairs statements on NSG hubs and coastal security
+• Harvard Business Review, "The Ordinary Heroes of the Taj" (2011)
+• The Hindu / PTI (26 Nov 2026) · ANI / New Indian Express (17 Nov 2026): Tahawwur Rana trial status
+
+Note: Tahawwur Rana is an accused; the trial is ongoing (as of Nov 2026). Times and some casualty figures are approximate and follow official timelines. The Mumbai map is schematic and not to scale. All illustrations, animation and music are original. Narration: Kokoro TTS (Hindi).
+
+In tribute to all the victims and martyrs of 26/11. 🙏
+
+#2611 #MumbaiAttacks #NeverForget #TukaramOmble #SandeepUnnikrishnan #History #Hindi
+```
+
+**Tags:** 26/11, 26/11 Mumbai attacks, Mumbai attacks 2008, 26/11 full story, 26/11 documentary, 26/11 in Hindi, Mumbai terror attack, Taj hotel attack, Taj Mahal Palace, Tukaram Omble, Major Sandeep Unnikrishnan, Hemant Karkare, Operation Black Tornado, NSG commandos, CST station, Nariman House, Leopold Cafe, Ajmal Kasab, David Headley, Tahawwur Rana, NIA, coastal security India, Mumbai history, Hindi documentary

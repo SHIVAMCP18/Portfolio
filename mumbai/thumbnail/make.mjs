@@ -9,8 +9,8 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{margin:0}#c{position:relative;width:1920px;height:1080px;overflow:hidden;background:#000}
 .o{text-shadow:-5px -5px 0 #120D0A,5px -5px 0 #120D0A,-5px 5px 0 #120D0A,5px 5px 0 #120D0A,0 6px 0 #120D0A,6px 0 0 #120D0A,14px 16px 0 #120D0A}
 .t{position:absolute;left:60px;top:30px;font:700 330px/1 Oswald;color:#F7F1E3;letter-spacing:4px}
-.s{position:absolute;left:70px;bottom:80px;font:800 150px/1.05 'Baloo 2';color:#F0B35A}
-.b{position:absolute;left:80px;top:400px;background:#A23B2A;color:#F7F1E3;font:800 72px 'Baloo 2';padding:4px 34px;border:6px solid #120D0A;box-shadow:10px 12px 0 rgba(0,0,0,.45);transform:rotate(-3deg)}
+.s{position:absolute;left:70px;bottom:80px;font:700 150px/1.05 'Oswald';color:#F0B35A}
+.b{position:absolute;left:80px;top:400px;background:#A23B2A;color:#F7F1E3;font:700 72px 'Oswald';padding:4px 34px;border:6px solid #120D0A;box-shadow:10px 12px 0 rgba(0,0,0,.45);transform:rotate(-3deg)}
 .v{position:absolute;inset:0;background:url(../build/assets/vignette.png)}
-</style></head><body><div id="c">${svg}<div class="v"></div><div class="t o">26/11</div><div class="b">पूरी कहानी</div><div class="s o">वो <span style="font-family:Oswald">60</span> घंटे</div></div></body></html>`;
+</style></head><body><div id="c">${svg}<div class="v"></div><div class="t o">26/11</div><div class="b">THE FULL STORY</div><div class="s o">60 HOURS OF TERROR</div></div></body></html>`;
 fs.writeFileSync(new URL('./thumb.html', import.meta.url), html);

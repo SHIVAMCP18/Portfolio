@@ -50,3 +50,38 @@ Iran History, History of Iran, Iran ki puri history, Persian Empire Hindi, Cyrus
 1. **s11** सिंधु → हिंदु: "'हिंदू' शब्द असल में ईरान से आया!"
 2. **s20** पारसी, दूध और चीनी: "दूध में चीनी की तरह…"
 3. **s26** नादिर शाह, दिल्ली 1739: "एक दिन में दिल्ली लूट ली"
+
+
+---
+## English version (use this)
+**Title:** The Entire History of Iran – 5000 Years in 15 Minutes (Hindi)
+
+**Description:**
+```
+Iran is in the headlines every day: war, missiles, a nuclear programme. But 2,500 years ago this land was the capital of the world's first superpower. And its bond with India runs deep: the word "Hindu" itself came from Iran, chess travelled from India to Iran, the Parsis came from Iran to Gujarat, and Nader Shah carried the Koh-i-Noor away from Delhi.
+
+So why is the land of the first superpower so isolated and surrounded by war today? And after losing so many times, how did Iran always stay Iran? This is the full history of Iran.
+
+0:00 Intro
+1:05 Land of the Aryans
+2:38 The First Superpower
+5:23 Clash with Rome
+6:38 The Language That Survived
+8:52 From the Mongols to Nader Shah
+10:03 The Curse of Oil
+11:38 Revolution and War
+13:57 The Answer
+
+Sources:
+• Michael Axworthy, "A History of Iran: Empire of the Mind"
+• Ervand Abrahamian, "A History of Modern Iran" (Cambridge)
+• Encyclopaedia Iranica · British Museum (Cyrus Cylinder) · Qissa-i Sanjan
+• CIA declassified history of the 1953 coup (2013)
+• 2025–2026 events: Reuters, AP, Al Jazeera reporting (checked up to Nov 2026)
+
+Maps: Natural Earth (public domain). Some figures are estimates. All illustrations, animation and music are original. Narration: Kokoro TTS (Hindi).
+
+#Iran #IranHistory #Persia #PersianEmpire #History #Documentary #Hindi
+```
+
+**Tags:** Iran history, history of Iran, Iran documentary, Iran in Hindi, Persian Empire, Persia history, Cyrus the Great, Darius, Persepolis, Achaemenid Empire, Sassanid Empire, Parsi history, Nader Shah, Koh-i-Noor, Iranian revolution 1979, Iran Iraq war, Iran Israel war, Iran explained, Middle East history, geopolitics, world history Hindi, history documentary

@@ -55,3 +55,38 @@ Afghanistan History, History of Afghanistan, Afghanistan ki puri history, Afghan
 
 ## Post time
 7:00 PM IST, on the same weekday every week.
+
+
+---
+## English version (use this)
+**Title:** The Entire History of Afghanistan – 2500 Years in 18 Minutes (Hindi)
+
+**Description:**
+```
+Alexander came. Genghis Khan came. The British, the Soviets and the Americans came… and they all left. That's why Afghanistan is called the "Graveyard of Empires". But how does this mountain country wear down great empires again and again? And if it is so strong, why is it so poor today?
+
+The full history of Afghanistan: the Achaemenid Empire and Alexander, Chandragupta Maurya and Ashoka's Kandahar edicts, the Kushans and the Buddhas of Bamiyan, Mahmud of Ghazni and Muhammad Ghori, Genghis Khan, Babur and the Mughals, Ahmad Shah Abdali and Panipat, the Great Game and the Durand Line, the Soviet war, the Taliban, 9/11, and the fall of Kabul on 15 August 2021.
+
+0:00 Intro
+1:25 A Country at the Crossroads
+2:14 From Alexander to the Buddha
+4:52 Sultans and Storms
+7:06 From Babur to Abdali
+8:56 The Great Game
+11:45 The Soviet War
+13:24 The Taliban and America
+16:48 The Answer
+
+Sources:
+• Thomas Barfield, "Afghanistan: A Cultural and Political History" (Princeton)
+• Jonathan L. Lee, "Afghanistan: A History from 1260 to the Present"
+• William Dalrymple, "Return of a King" (2013)
+• Encyclopaedia Iranica · UNESCO (Bamiyan) · Baburnama (tr. Thackston)
+• Brown University, Costs of War (2021) · Ministry of External Affairs, India
+
+Maps: Natural Earth (public domain). Only Afghanistan's outline is drawn; other borders are omitted on purpose. Some figures are estimates. All illustrations, animation and music are original. Narration: Kokoro TTS (Hindi).
+
+#Afghanistan #AfghanistanHistory #GraveyardOfEmpires #History #Taliban #Documentary #Hindi
+```
+
+**Tags:** Afghanistan history, history of Afghanistan, Afghanistan documentary, Afghanistan in Hindi, Graveyard of Empires, Afghanistan explained, Taliban history, Taliban explained, Bamiyan Buddhas, Mahmud of Ghazni, Babur, Ahmad Shah Abdali, Third Battle of Panipat, Great Game, Durand Line, Soviet Afghan war, fall of Kabul 2021, Alexander the Great Afghanistan, Ashoka Kandahar, geopolitics, world history Hindi, history documentary
