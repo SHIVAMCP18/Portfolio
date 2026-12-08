@@ -1,0 +1,206 @@
+[
+ {
+  "kind": "scene",
+  "id": "s01",
+  "start": 0,
+  "dur": 25.154
+ },
+ {
+  "kind": "scene",
+  "id": "s02",
+  "start": 25.154,
+  "dur": 17.548
+ },
+ {
+  "kind": "scene",
+  "id": "s03",
+  "start": 42.702,
+  "dur": 20.15
+ },
+ {
+  "kind": "chapter",
+  "id": "ch1",
+  "start": 62.852,
+  "dur": 2.8,
+  "chap": [
+   1,
+   "खोज"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s04",
+  "start": 65.652,
+  "dur": 19.538
+ },
+ {
+  "kind": "scene",
+  "id": "s05",
+  "start": 85.19,
+  "dur": 20.98
+ },
+ {
+  "kind": "scene",
+  "id": "s06",
+  "start": 106.17,
+  "dur": 18.59
+ },
+ {
+  "kind": "chapter",
+  "id": "ch2",
+  "start": 124.76,
+  "dur": 2.8,
+  "chap": [
+   2,
+   "देवी का श्राप"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s07",
+  "start": 127.56,
+  "dur": 22.97
+ },
+ {
+  "kind": "scene",
+  "id": "s08",
+  "start": 150.53,
+  "dur": 17.57
+ },
+ {
+  "kind": "scene",
+  "id": "s09",
+  "start": 168.1,
+  "dur": 20.365
+ },
+ {
+  "kind": "chapter",
+  "id": "ch3",
+  "start": 188.465,
+  "dur": 2.8,
+  "chap": [
+   3,
+   "पहली जाँच"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s10",
+  "start": 191.26500000000001,
+  "dur": 12.622
+ },
+ {
+  "kind": "scene",
+  "id": "s11",
+  "start": 203.887,
+  "dur": 14.157
+ },
+ {
+  "kind": "scene",
+  "id": "s12",
+  "start": 218.044,
+  "dur": 15.551
+ },
+ {
+  "kind": "scene",
+  "id": "s13",
+  "start": 233.595,
+  "dur": 16.914
+ },
+ {
+  "kind": "chapter",
+  "id": "ch4",
+  "start": 250.50900000000001,
+  "dur": 2.8,
+  "chap": [
+   4,
+   "डीएनए का झटका"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s14",
+  "start": 253.30900000000003,
+  "dur": 19.854
+ },
+ {
+  "kind": "scene",
+  "id": "s15",
+  "start": 273.163,
+  "dur": 13.757
+ },
+ {
+  "kind": "scene",
+  "id": "s16",
+  "start": 286.92,
+  "dur": 13.066
+ },
+ {
+  "kind": "scene",
+  "id": "s17",
+  "start": 299.986,
+  "dur": 18.919
+ },
+ {
+  "kind": "scene",
+  "id": "s18",
+  "start": 318.905,
+  "dur": 15.071
+ },
+ {
+  "kind": "scene",
+  "id": "s19",
+  "start": 333.976,
+  "dur": 14.115
+ },
+ {
+  "kind": "chapter",
+  "id": "ch5",
+  "start": 348.091,
+  "dur": 2.8,
+  "chap": [
+   5,
+   "तो सच क्या है?"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s20",
+  "start": 350.891,
+  "dur": 20.959
+ },
+ {
+  "kind": "scene",
+  "id": "s21",
+  "start": 371.85,
+  "dur": 19.017
+ },
+ {
+  "kind": "scene",
+  "id": "s22",
+  "start": 390.867,
+  "dur": 19.793
+ },
+ {
+  "kind": "chapter",
+  "id": "ch6",
+  "start": 410.66,
+  "dur": 2.8,
+  "chap": [
+   6,
+   "फ़ैसला"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s23",
+  "start": 413.46000000000004,
+  "dur": 19.8
+ },
+ {
+  "kind": "scene",
+  "id": "s24",
+  "start": 433.26000000000005,
+  "dur": 22.447
+ }
+]
