@@ -1,0 +1,10 @@
+{
+  "src": "chandrayaan/output/chandrayaan-hindi-1080p.mp4",
+  "srt": "chandrayaan/captions.srt",
+  "lang": "hi",
+  "segments": [[0, 24.8], [291.5, 300.2], [300.5, 316.6], [328.0, 333.8]],
+  "title": "चाँद पर भारत|चंद्रयान-3",
+  "cta": "पूरी कहानी चैनल पर ▶",
+  "out": "chandrayaan-short.mp4",
+  "captions": "Chandrayaan-3-Short-Hindi-Captions.srt"
+}
