@@ -39,7 +39,8 @@ Subscribe for more history and mystery stories in Hindi.
 #Roopkund #SkeletonLake #Mystery #Uttarakhand #HindiDocumentary
 
 ## Tags (YouTube)
-roopkund, roopkund lake, skeleton lake, roopkund skeleton lake, roopkund mystery, skeleton lake mystery, roopkund lake mystery in hindi, mystery lake india, roopkund trek, uttarakhand mystery, himalaya mystery, nanda devi, nanda devi raj jat, trishul peak, chamoli, lake of skeletons, roopkund dna study, ancient dna india, mediterranean skeletons india, hailstorm skeletons, unsolved mysteries india, indian mysteries, rahasya, rahasyamayi jheel, hindi documentary, history in hindi, mystery in hindi, animated documentary, animated history, unsolved mysteries, mysterious places in india, himalayas, uttarakhand, roopkund kankal, kankalon ki jheel, junargali, roopkund explained, skeleton lake explained, india history facts
+roopkund, skeleton lake, roopkund lake, roopkund mystery, skeleton lake mystery, roopkund lake mystery in hindi, roopkund skeleton lake, mystery lake india, roopkund trek, nanda devi, uttarakhand mystery, lake of skeletons, roopkund dna, kankalon ki jheel, unsolved mysteries india, indian mysteries, hindi documentary, mystery in hindi, history in hindi, animated documentary, himalayas, uttarakhand, rahasyamayi jheel, trishul peak, chamoli  
+_(460/500 characters as YouTube counts them)_
 
 ## Hashtags (Instagram / Shorts)
 #roopkund #roopkundlake #skeletonlake #roopkundtrek #uttarakhand #himalayas #indianmysteries #mystery #unsolvedmysteries #history #historyfacts #hindi #documentary #nandadevi #chamoli #uttarakhandtourism #himalaya #mysterious #india #storytelling

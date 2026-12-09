@@ -12,7 +12,8 @@ At 5,000 m in the Himalayas, a frozen lake hides hundreds of human skeletons. DN
 
 #shorts #roopkund #skeletonlake #mystery #uttarakhand #hindi
 
-**Tags:** shorts, roopkund, skeleton lake, roopkund mystery, skeleton lake mystery, mystery lake india, roopkund lake, uttarakhand, himalayas, unsolved mysteries, indian mysteries, mystery in hindi, history in hindi, hindi shorts, ancient dna, mediterranean skeletons, nanda devi, roopkund trek, facts in hindi, rahasya, animated history
+**Tags:** shorts, roopkund, skeleton lake, roopkund mystery, skeleton lake mystery, roopkund lake, mystery lake india, roopkund trek, nanda devi, uttarakhand, himalayas, unsolved mysteries, indian mysteries, mystery in hindi, history in hindi, hindi shorts, ancient dna, facts in hindi, kankalon ki jheel, roopkund skeleton lake, uttarakhand mystery, lake of skeletons, animated history, rahasya  
+_(400/500 characters as YouTube counts them)_
 
 ## Instagram Reel
 **Caption:**
