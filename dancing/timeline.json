@@ -1,0 +1,180 @@
+[
+ {
+  "kind": "scene",
+  "id": "s01",
+  "start": 0,
+  "dur": 14.383
+ },
+ {
+  "kind": "scene",
+  "id": "s02",
+  "start": 14.383,
+  "dur": 10.547
+ },
+ {
+  "kind": "scene",
+  "id": "s03",
+  "start": 24.93,
+  "dur": 12.619
+ },
+ {
+  "kind": "chapter",
+  "id": "ch1",
+  "start": 37.549,
+  "dur": 2.8,
+  "chap": [
+   1,
+   "मुश्किल दौर"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s04",
+  "start": 40.349,
+  "dur": 12.381
+ },
+ {
+  "kind": "scene",
+  "id": "s05",
+  "start": 52.73,
+  "dur": 10.771
+ },
+ {
+  "kind": "scene",
+  "id": "s06",
+  "start": 63.501,
+  "dur": 11.727
+ },
+ {
+  "kind": "chapter",
+  "id": "ch2",
+  "start": 75.228,
+  "dur": 2.8,
+  "chap": [
+   2,
+   "पहला नाच"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s07",
+  "start": 78.02799999999999,
+  "dur": 15.73
+ },
+ {
+  "kind": "scene",
+  "id": "s08",
+  "start": 93.758,
+  "dur": 10.935
+ },
+ {
+  "kind": "scene",
+  "id": "s09",
+  "start": 104.693,
+  "dur": 9.596
+ },
+ {
+  "kind": "scene",
+  "id": "s10",
+  "start": 114.289,
+  "dur": 12.604
+ },
+ {
+  "kind": "chapter",
+  "id": "ch3",
+  "start": 126.893,
+  "dur": 2.8,
+  "chap": [
+   3,
+   "शहर का इलाज"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s11",
+  "start": 129.693,
+  "dur": 12.469
+ },
+ {
+  "kind": "scene",
+  "id": "s12",
+  "start": 142.162,
+  "dur": 15.081
+ },
+ {
+  "kind": "scene",
+  "id": "s13",
+  "start": 157.243,
+  "dur": 6.885
+ },
+ {
+  "kind": "scene",
+  "id": "s14",
+  "start": 164.128,
+  "dur": 17.131
+ },
+ {
+  "kind": "scene",
+  "id": "s15",
+  "start": 181.259,
+  "dur": 9.245
+ },
+ {
+  "kind": "scene",
+  "id": "s16",
+  "start": 190.504,
+  "dur": 15.143
+ },
+ {
+  "kind": "scene",
+  "id": "s17",
+  "start": 205.647,
+  "dur": 5.83
+ },
+ {
+  "kind": "chapter",
+  "id": "ch4",
+  "start": 211.477,
+  "dur": 2.8,
+  "chap": [
+   4,
+   "असली वजह?"
+  ]
+ },
+ {
+  "kind": "scene",
+  "id": "s18",
+  "start": 214.27700000000002,
+  "dur": 13.451
+ },
+ {
+  "kind": "scene",
+  "id": "s19",
+  "start": 227.728,
+  "dur": 13.792
+ },
+ {
+  "kind": "scene",
+  "id": "s20",
+  "start": 241.52,
+  "dur": 13.712
+ },
+ {
+  "kind": "scene",
+  "id": "s21",
+  "start": 255.232,
+  "dur": 11.129
+ },
+ {
+  "kind": "scene",
+  "id": "s22",
+  "start": 266.361,
+  "dur": 11.456
+ },
+ {
+  "kind": "scene",
+  "id": "s23",
+  "start": 277.817,
+  "dur": 14.013
+ }
+]

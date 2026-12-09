@@ -1,0 +1,10 @@
+{
+  "src": "emu/output/emu-hindi-1080p.mp4",
+  "srt": "emu/captions.srt",
+  "lang": "hi",
+  "segments": [[0, 19.3], [133.1, 154.0], [223.8, 236.3]],
+  "title": "सेना vs पक्षी|ग्रेट ईमू वॉर",
+  "cta": "पूरी कहानी चैनल पर ▶",
+  "out": "emu-short.mp4",
+  "captions": "Great-Emu-War-Short-Hindi-Captions.srt"
+}

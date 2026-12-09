@@ -1,0 +1,10 @@
+{
+  "src": "lonar/output/lonar-hindi-1080p.mp4",
+  "srt": "lonar/captions.srt",
+  "lang": "hi",
+  "segments": [[0, 25.1], [64.1, 74.4], [102.6, 112.5], [210.0, 220.2]],
+  "title": "उल्कापिंड की झील|लोणार",
+  "cta": "पूरी कहानी चैनल पर ▶",
+  "out": "lonar-short.mp4",
+  "captions": "Lonar-Crater-Short-Hindi-Captions.srt"
+}
