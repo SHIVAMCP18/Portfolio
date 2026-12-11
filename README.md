@@ -8,7 +8,7 @@ House style: **Ink & Amber**. Cut-paper illustrations on newsprint, with an ink-
 |---|---|---|
 | HyperFrames 0.9.63 (`node_modules`) | Renders the HTML scenes to MP4 | `npx hyperframes render <project>/build -o out.mp4` |
 | GSAP 3 | Scene animation (timelines are paused and seeked by HyperFrames) | bundled into each build |
-| Kokoro TTS (`.venv`, `models/`) | Narration voice, local and free (`bm_george`) | `.venv/bin/python tools/voice_scenes.py <project>` |
+| Kokoro TTS (`.venv`, `models/`) | Narration voice, local and free. **Channel voice: female blend `hf_alpha+hf_beta`, speed 1.05, lang `hi`** (chosen Dec 2026) | `.venv/bin/python tools/voice_scenes.py <project>` |
 | faster-whisper (`.venv`) | Word timings. Its model is downloaded from Hugging Face, which this cloud sandbox blocks, so `voice_scenes.py` takes sentence timings straight from the synthesized audio instead | — |
 | ffmpeg | Audio and video helpers | system |
 | Fonts | Playfair Display, Oswald, Special Elite (`@fontsource`) | bundled into each build |
@@ -31,7 +31,7 @@ mkdir -p models && cd models && for f in kokoro-v1.0.onnx voices-v1.0.bin; do cu
 ## Making a video
 1. Write `<video>/script.md`, with one `## sNN name` block per scene and a sources section at the end.
 2. Split it into `scenes.json`; see how `molasses-flood` was split.
-3. `.venv/bin/python tools/voice_scenes.py <video> bm_george 0.95`
+3. `.venv/bin/python tools/voice_scenes.py <video> hf_alpha+hf_beta 1.05 hi`
 4. `.venv/bin/python tools/music.py <video>/audio <seconds>`
 5. Write `<video>/scenes.mjs`. Use `A.cue('word')` to time animations to the narration.
 6. `node lib/build.mjs <video>`, then storyboard it with `npx hyperframes snapshot <video>/build --at ...`
